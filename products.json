@@ -131,7 +131,7 @@
     "id": 17,
     "name": "Mesin Gilingan Daging Manual + Meja Besi",
     "image": "assets/products/product-17.jpeg",
-    "category": "Meja & Kabinet",
+    "category": "Peralatan Dapur",
     "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
     "provisional": false
   },
@@ -155,7 +155,7 @@
     "id": 20,
     "name": "Kwali Range 1 Tungku + Kran + Mangkok Sop",
     "image": "assets/products/product-20.jpeg",
-    "category": "Meja & Kabinet",
+    "category": "Peralatan Memasak",
     "description": "Ukuran 89 x 89 x 80\nUkuran Backflash 89 x 30",
     "provisional": true
   },
@@ -283,7 +283,7 @@
     "id": 36,
     "name": "Meja 2 Susun New (Costum)",
     "image": "assets/products/product-36.jpeg",
-    "category": "Peralatan Dapur",
+    "category": "Meja & Kabinet",
     "description": "Ukuran 200 x 70 x 85",
     "provisional": true
   },
@@ -363,7 +363,7 @@
     "id": 47,
     "name": "Sofa Panjang",
     "image": "assets/products/product-47.jpeg",
-    "category": "Meja & Kabinet",
+    "category": "Sofa",
     "description": "Ukuran 160 x 56 x 78",
     "provisional": true
   },
@@ -371,7 +371,7 @@
     "id": 48,
     "name": "Sink 1 lobang Jumbo New (Costum)",
     "image": "assets/products/product-48.jpeg",
-    "category": "Meja & Kabinet",
+    "category": "Sink & Pencucian",
     "description": "Ukuran 150x70x85 \nUkuran Bowl 130x50x30",
     "provisional": true
   },
@@ -436,7 +436,7 @@
     "id": 57,
     "name": "Meja cuci",
     "image": "assets/products/product-57.jpeg",
-    "category": "Peralatan Dapur",
+    "category": "Meja & Kabinet",
     "description": "Ukuran 70 x 60 x 75",
     "provisional": true
   },
@@ -524,7 +524,7 @@
     "id": 68,
     "name": "Kabinet + Etalase Kaca Nayati",
     "image": "assets/products/product-68.jpeg",
-    "category": "Pendingin & Showcase",
+    "category": "Meja & Kabinet",
     "description": "Ukuran 90 x 60 x 187",
     "provisional": false
   },
@@ -540,7 +540,7 @@
     "id": 70,
     "name": "Rak 4 Susun Jari",
     "image": "assets/products/product-70.jpeg",
-    "category": "Peralatan Dapur",
+    "category": "Rak & Trolley",
     "description": "Ukuran 120 x 50 x 155",
     "provisional": true
   },
@@ -548,7 +548,7 @@
     "id": 71,
     "name": "Sink 2 lobang Merk MUTU",
     "image": "assets/products/product-71.jpeg",
-    "category": "Peralatan Dapur",
+    "category": "Sink & Pencucian",
     "description": "Ukuran 120 x 60 x 85 \nUkuran Bowl 50 x 40 x 25",
     "provisional": true
   },
@@ -564,7 +564,7 @@
     "id": 73,
     "name": "Sink 2 Lobang Sayap tebal",
     "image": "assets/products/product-73.jpeg",
-    "category": "Peralatan Dapur",
+    "category": "Sink & Pencucian",
     "description": "Ukuran 200 x 70 x 84\nUkuran Bowl 49,5 x 49,5 x 29,5",
     "provisional": true
   },
@@ -612,7 +612,7 @@
     "id": 79,
     "name": "Sofa Pendek",
     "image": "assets/products/product-79.jpeg",
-    "category": "Meja & Kabinet",
+    "category": "Sofa",
     "description": "Ukuran 69 x 56 x 78",
     "provisional": true
   },

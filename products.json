@@ -1,0 +1,659 @@
+[
+  {
+    "id": 1,
+    "name": "Rak Jari 4 Susun New (Costum)",
+    "image": "assets/products/product-01.jpeg",
+    "category": "Rak & Trolley",
+    "description": "Ukuran 150 x 50 x 155",
+    "provisional": true
+  },
+  {
+    "id": 2,
+    "name": "Meja 1 Susun backflash",
+    "image": "assets/products/product-02.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 65 x 62,5 x 85,5\nBackflash 65 x 3,5",
+    "provisional": false
+  },
+  {
+    "id": 3,
+    "name": "Kabinet 1 Pintu+Ambalan",
+    "image": "assets/products/product-03.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 50 x 60 x 85",
+    "provisional": false
+  },
+  {
+    "id": 4,
+    "name": "Meja Bumbu 1 Susun",
+    "image": "assets/products/product-04.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 50 x 70 x 85\nBahan tebal",
+    "provisional": true
+  },
+  {
+    "id": 5,
+    "name": "Bar station",
+    "image": "assets/products/product-05.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150 x 60 x 84\nUkuran uppershelf 150 x 30 x 40 & 120 x 30 x 70",
+    "provisional": false
+  },
+  {
+    "id": 6,
+    "name": "Sink 1 lobang Jumbo New (Costum)",
+    "image": "assets/products/product-06.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "150x70x85 \nUkuran Bowl 100x50x30",
+    "provisional": true
+  },
+  {
+    "id": 7,
+    "name": "Meja Kompor + Backflash ",
+    "image": "assets/products/product-07.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 60 x 60 x 50\nUkuran Backflash 60 x 15",
+    "provisional": true
+  },
+  {
+    "id": 8,
+    "name": "Kompor Stokpot High Pressure",
+    "image": "assets/products/product-08.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": true
+  },
+  {
+    "id": 9,
+    "name": "Meja 3 Susun V2",
+    "image": "assets/products/product-09.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 100 x 70 x84",
+    "provisional": false
+  },
+  {
+    "id": 10,
+    "name": "Sink 2 lobang Sayap New Costum + Avar",
+    "image": "assets/products/product-10.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 120 x 70 x 85 \nUkuran Bowl 40 x 40 x 30",
+    "provisional": false
+  },
+  {
+    "id": 11,
+    "name": "Meja 2 Susun New (Costum)",
+    "image": "assets/products/product-11.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150x75x85\nBahan Tebal",
+    "provisional": true
+  },
+  {
+    "id": 12,
+    "name": "Sink 2 Lobang sayap",
+    "image": "assets/products/product-12.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 150 x 60 x 85\nUkuran  Bowl 40 x 40 x 30",
+    "provisional": true
+  },
+  {
+    "id": 13,
+    "name": "Meja 2 Susun Backflash ",
+    "image": "assets/products/product-13.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 200 x 70 x 84",
+    "provisional": true
+  },
+  {
+    "id": 14,
+    "name": "Grill Batu Lava Include Meja",
+    "image": "assets/products/product-14.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 70 x 68 x 82",
+    "provisional": true
+  },
+  {
+    "id": 15,
+    "name": "Mesin Juice Dispenser 3 Tabung (1 Unit)",
+    "image": "assets/products/product-15.jpeg",
+    "category": "Peralatan Dapur",
+    "description": "Ukuran 610 x 450 x  665",
+    "provisional": true
+  },
+  {
+    "id": 16,
+    "name": "Meja 2 Susun New (Costum)",
+    "image": "assets/products/product-16.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150 x 75 x 85",
+    "provisional": true
+  },
+  {
+    "id": 17,
+    "name": "Mesin Gilingan Daging Manual + Meja Besi",
+    "image": "assets/products/product-17.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": false
+  },
+  {
+    "id": 18,
+    "name": "Trolley Bakery New Costum",
+    "image": "assets/products/product-18.jpeg",
+    "category": "Rak & Trolley",
+    "description": "Ukuran 49 x 62 x 185\nUkuran Tray 42 x 60\n18 Tray",
+    "provisional": false
+  },
+  {
+    "id": 19,
+    "name": "Meja 2 Susun Backflash Merk MUTU",
+    "image": "assets/products/product-19.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150 x 70 x 85",
+    "provisional": false
+  },
+  {
+    "id": 20,
+    "name": "Kwali Range 1 Tungku + Kran + Mangkok Sop",
+    "image": "assets/products/product-20.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 89 x 89 x 80\nUkuran Backflash 89 x 30",
+    "provisional": true
+  },
+  {
+    "id": 21,
+    "name": "Freezer Star Cool",
+    "image": "assets/products/product-21.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Kapasitas 282 liter",
+    "provisional": true
+  },
+  {
+    "id": 22,
+    "name": "Meja 2 Susun Backflash Jari Tebal & Berat",
+    "image": "assets/products/product-22.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 200 x 62 x 85",
+    "provisional": false
+  },
+  {
+    "id": 23,
+    "name": "Meja 3 Susun Jari",
+    "image": "assets/products/product-23.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran: 140 x 60 x 85",
+    "provisional": false
+  },
+  {
+    "id": 24,
+    "name": "Showcase RSA Vision-220",
+    "image": "assets/products/product-24.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Kapasitas 220 Liter",
+    "provisional": false
+  },
+  {
+    "id": 25,
+    "name": "Kabinet Pintu Sleding ada ambalan",
+    "image": "assets/products/product-25.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 160 x 56,5 x 80",
+    "provisional": false
+  },
+  {
+    "id": 26,
+    "name": "Meja Kompor 2 Susun Backflash V2",
+    "image": "assets/products/product-26.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 80 x 63 x 66\nBackflash 80 x 3,5",
+    "provisional": false
+  },
+  {
+    "id": 27,
+    "name": "Meja 3 Susun",
+    "image": "assets/products/product-27.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran: 130 x 60 x 86",
+    "provisional": false
+  },
+  {
+    "id": 28,
+    "name": "Whallshelf",
+    "image": "assets/products/product-28.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 100 x 30 x 30",
+    "provisional": true
+  },
+  {
+    "id": 29,
+    "name": "Kompor 4 Tungku Medium + Meja",
+    "image": "assets/products/product-29.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran kompor 60,5 x 70,7 x 26\nUkuran Meja: 72 x 70 x 61",
+    "provisional": false
+  },
+  {
+    "id": 30,
+    "name": "Sink 1 lobang New Costum plus Avur",
+    "image": "assets/products/product-30.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 70 x 70 x 85\nUkuran Bowl 50 x 50 x 30",
+    "provisional": false
+  },
+  {
+    "id": 31,
+    "name": "Meja 2 Susun Backflash",
+    "image": "assets/products/product-31.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 80 x 75 x 83",
+    "provisional": false
+  },
+  {
+    "id": 32,
+    "name": "Sink 2 lobang Sayap New Costum + Avar V2",
+    "image": "assets/products/product-32.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 150 x 70 x 85 \nUkuran Bowl 50 x 50 x 30",
+    "provisional": false
+  },
+  {
+    "id": 33,
+    "name": "Meja 2 Susun",
+    "image": "assets/products/product-33.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150 x 70x 85",
+    "provisional": true
+  },
+  {
+    "id": 34,
+    "name": "Meja 2 Susun Backflash ",
+    "image": "assets/products/product-34.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 120 x 70 x 84\nUkuran Backflash 120 x 10",
+    "provisional": true
+  },
+  {
+    "id": 35,
+    "name": "Kabinet 1 Pintu Ambalan",
+    "image": "assets/products/product-35.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 50 x 60 x 80",
+    "provisional": false
+  },
+  {
+    "id": 36,
+    "name": "Meja 2 Susun New (Costum)",
+    "image": "assets/products/product-36.jpeg",
+    "category": "Peralatan Dapur",
+    "description": "Ukuran 200 x 70 x 85",
+    "provisional": true
+  },
+  {
+    "id": 37,
+    "name": "Showcase 1 Pintu, merk GEA",
+    "image": "assets/products/product-37.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Kapasitas 192 L",
+    "provisional": false
+  },
+  {
+    "id": 38,
+    "name": "Greasetrap",
+    "image": "assets/products/product-38.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 40 x 30 x 30",
+    "provisional": false
+  },
+  {
+    "id": 39,
+    "name": "Meja Kompor 2 Susun Jari ",
+    "image": "assets/products/product-39.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 70 x 50 x 62",
+    "provisional": true
+  },
+  {
+    "id": 40,
+    "name": "Meja 2 Susun Backflash Jari",
+    "image": "assets/products/product-40.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 95 x 60 x 85",
+    "provisional": false
+  },
+  {
+    "id": 41,
+    "name": "Sink 1 Lobang Sayap Backflash",
+    "image": "assets/products/product-41.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 150 x 75 x 80\nUkuran Backflash 150 x 17\nUkuran Bowl 50 x 50 x 30",
+    "provisional": false
+  },
+  {
+    "id": 43,
+    "name": "Meja 2 Susun Backflash Kombinasi",
+    "image": "assets/products/product-43.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 200 (115 x 70 x 66 + 85 x 70 x 88)",
+    "provisional": false
+  },
+  {
+    "id": 44,
+    "name": "Showcase GEA",
+    "image": "assets/products/product-44.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": " Kapasitas 282 L",
+    "provisional": true
+  },
+  {
+    "id": 45,
+    "name": "Meja Kabinet backflash 2 Susun",
+    "image": "assets/products/product-45.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 65 x 70 x 82\nBahan tebal",
+    "provisional": false
+  },
+  {
+    "id": 46,
+    "name": "Hood New (Costum)",
+    "image": "assets/products/product-46.jpeg",
+    "category": "Ventilasi Dapur",
+    "description": "Ukuran 200 x 90 x 50 x 30",
+    "provisional": true
+  },
+  {
+    "id": 47,
+    "name": "Sofa Panjang",
+    "image": "assets/products/product-47.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 160 x 56 x 78",
+    "provisional": true
+  },
+  {
+    "id": 48,
+    "name": "Sink 1 lobang Jumbo New (Costum)",
+    "image": "assets/products/product-48.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150x70x85 \nUkuran Bowl 130x50x30",
+    "provisional": true
+  },
+  {
+    "id": 49,
+    "name": "Meja 3 Susun",
+    "image": "assets/products/product-49.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 120 x 70 x 85",
+    "provisional": true
+  },
+  {
+    "id": 50,
+    "name": "Kompor Kwali Range 1 Tungku High Pressure",
+    "image": "assets/products/product-50.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 75 x 90 x 77\nDipakai buat masak partai besar & membutuhkan api dengan tekanan tinggi",
+    "provisional": false
+  },
+  {
+    "id": 51,
+    "name": "Meja 2 Susun",
+    "image": "assets/products/product-51.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 120 x 60 x 83",
+    "provisional": false
+  },
+  {
+    "id": 52,
+    "name": "Greasetrap new Costum",
+    "image": "assets/products/product-52.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 53 x 27 x 25",
+    "provisional": false
+  },
+  {
+    "id": 53,
+    "name": "Meja 2 Susun Backflash V2",
+    "image": "assets/products/product-53.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 200 x 70 x 81,5\nUkuran Backflash 200 x 15",
+    "provisional": false
+  },
+  
+  {
+    "id": 55,
+    "name": "Meja 1 Susun",
+    "image": "assets/products/product-55.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 180 x 90 x 84",
+    "provisional": false
+  },
+  {
+    "id": 56,
+    "name": "Trolley Jari",
+    "image": "assets/products/product-56.jpeg",
+    "category": "Rak & Trolley",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": true
+  },
+  {
+    "id": 57,
+    "name": "Meja cuci",
+    "image": "assets/products/product-57.jpeg",
+    "category": "Peralatan Dapur",
+    "description": "Ukuran 70 x 60 x 75",
+    "provisional": true
+  },
+  {
+    "id": 58,
+    "name": "Sink 1 Lobang Merk MUTU",
+    "image": "assets/products/product-58.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 60 x 60 x 85\nUkuran Bowl 45 x 40 x 24",
+    "provisional": false
+  },
+  {
+    "id": 59,
+    "name": "Meja Kompor 2 Susun Backflash",
+    "image": "assets/products/product-59.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 80 x 60 x 63\nBackflash 80 x 30",
+    "provisional": false
+  },
+  {
+    "id": 60,
+    "name": "Meja Bumbu 2 Susun",
+    "image": "assets/products/product-60.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 95 x 30 x 85",
+    "provisional": false
+  },
+  {
+    "id": 61,
+    "name": "Under Counter Chiller Merk Massema",
+    "image": "assets/products/product-61.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Ukuran 120 x 75 x 85 ",
+    "provisional": false
+  },
+  {
+    "id": 62,
+    "name": "Sink 3 lobang Sayap New(Costum) + Avur",
+    "image": "assets/products/product-62.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 200 x 70 x 85 \nUkuran Bowl 50 x 50 x 30",
+    "provisional": true
+  },
+  {
+    "id": 63,
+    "name": "Bain Marie likes new",
+    "image": "assets/products/product-63.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 60 x 70 x 80\nAlat penghangat makanan,dengan wadah air",
+    "provisional": false
+  },
+  {
+    "id": 64,
+    "name": "Sink 1 lobang sayap, include kran",
+    "image": "assets/products/product-64.jpeg",
+    "category": "Sink & Pencucian",
+    "description": "Ukuran 100 x 60 x 82",
+    "provisional": false
+  },
+  {
+    "id": 65,
+    "name": "Meja 2 Susun Backflash Panjang",
+    "image": "assets/products/product-65.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 180 x 70 x 85\nUkuran Backflash 180 x 15",
+    "provisional": false
+  },
+  {
+    "id": 66,
+    "name": "Meja Kompor 2 Susun Jari + Backflash ",
+    "image": "assets/products/product-66.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 75 x 60 x 62\nUkuran Backflash 75 x 25",
+    "provisional": true
+  },
+  {
+    "id": 67,
+    "name": "Meja Kasir 2 Susun Backflash",
+    "image": "assets/products/product-67.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 110 x 75 x 82\nUkuran Backflash 110 x 15",
+    "provisional": false
+  },
+  {
+    "id": 68,
+    "name": "Kabinet + Etalase Kaca Nayati",
+    "image": "assets/products/product-68.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Ukuran 90 x 60 x 187",
+    "provisional": false
+  },
+  {
+    "id": 69,
+    "name": "Meja Cuci 2 Susun Backflash",
+    "image": "assets/products/product-69.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 105 x 75 x 88",
+    "provisional": false
+  },
+  {
+    "id": 70,
+    "name": "Rak 4 Susun Jari",
+    "image": "assets/products/product-70.jpeg",
+    "category": "Peralatan Dapur",
+    "description": "Ukuran 120 x 50 x 155",
+    "provisional": true
+  },
+  {
+    "id": 71,
+    "name": "Sink 2 lobang Merk MUTU",
+    "image": "assets/products/product-71.jpeg",
+    "category": "Peralatan Dapur",
+    "description": "Ukuran 120 x 60 x 85 \nUkuran Bowl 50 x 40 x 25",
+    "provisional": true
+  },
+  {
+    "id": 72,
+    "name": "Meja Kabinet Pintu Sleding",
+    "image": "assets/products/product-72.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 150 x 80 x 85",
+    "provisional": true
+  },
+  {
+    "id": 73,
+    "name": "Sink 2 Lobang Sayap tebal",
+    "image": "assets/products/product-73.jpeg",
+    "category": "Peralatan Dapur",
+    "description": "Ukuran 200 x 70 x 84\nUkuran Bowl 49,5 x 49,5 x 29,5",
+    "provisional": true
+  },
+  {
+    "id": 74,
+    "name": "Bain Marie likes new V2",
+    "image": "assets/products/product-74.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 50 x 70 x 80\nBuat penghangat makanan dengan wadah air",
+    "provisional": false
+  },
+  {
+    "id": 75,
+    "name": "Meja 2 Susun tebal",
+    "image": "assets/products/product-75.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 79 x 60 x 74",
+    "provisional": false
+  },
+  {
+    "id": 76,
+    "name": "Kompor Kwali Range 2 Tungku",
+    "image": "assets/products/product-76.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran: 140 x 80 x 77\n Cocok untuk memasak masakan yang membutuhkan api bertekanan tinggi dengan dua wajan sekaligus.",
+    "provisional": false
+  },
+  {
+    "id": 77,
+    "name": "Meja 2 Susun ",
+    "image": "assets/products/product-77.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 100 x 70 x 87",
+    "provisional": true
+  },
+  {
+    "id": 78,
+    "name": "Hood + Filter",
+    "image": "assets/products/product-78.jpeg",
+    "category": "Ventilasi Dapur",
+    "description": "Ukuran 370 x 90 x 50 x 30",
+    "provisional": true
+  },
+  {
+    "id": 79,
+    "name": "Sofa Pendek",
+    "image": "assets/products/product-79.jpeg",
+    "category": "Meja & Kabinet",
+    "description": "Ukuran 69 x 56 x 78",
+    "provisional": true
+  },
+  {
+    "id": 80,
+    "name": "Kompor High Pressure New (Costum)",
+    "image": "assets/products/product-80.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Ukuran 48,5 x 57,5 x 70,5",
+    "provisional": true
+  },
+  {
+    "id": 81,
+    "name": "Hot Dog Maker GRL-ER27 Mesin Bakar Sosis Merk Fomac",
+    "image": "assets/products/product-81.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": false
+  },
+  {
+    "id": 82,
+    "name": "Hood New Costum",
+    "image": "assets/products/product-82.jpeg",
+    "category": "Ventilasi Dapur",
+    "description": "Ukuran 230 x 90 x 50 x 30",
+    "provisional": false
+  },
+  {
+    "id": 83,
+    "name": "Kompor Kwali Range 2 Tungku + Mangkok Sop High Pressure New/Costum (2 unit)",
+    "image": "assets/products/Kompor Kwali Range 2 tunguk + Mangkok Sop.jpeg",
+    "category": "Peralatan Memasak",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": false
+  },
+    {
+    "id": 84,
+    "name": "Showcase 2 pintu merk DAIMITSU",
+    "image": "assets/products/product-83.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": false
+  }
+]

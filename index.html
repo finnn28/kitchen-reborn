@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kitchen Reborn menyediakan berbagai perlengkapan dapur komersial dan peralatan stainless steel.">
+  <title>Kitchen Reborn | Perlengkapan Dapur Profesional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><img src="assets/logo.jpeg" alt="Kitchen Reborn"><span>Kitchen <b>Reborn</b></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+  <nav id="nav"><a href="#home">Beranda</a><a href="#catalog">Katalog Produk</a><a href="#about">Tentang Kami</a><a href="#contact">Kontak</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <h1>Bangun Dapur<br><em>Lebih Profesional.</em></h1>
+    <p>Temukan perlengkapan dapur komersial berkualitas untuk mendukung setiap kebutuhan bisnis kuliner Anda.</p>
+    <div class="hero-actions"><a class="btn-primary" href="#catalog">Lihat Katalog <span>→</span></a><a class="text-link" href="#about">Kenali Kitchen Reborn</a></div>
+    <div class="hero-note"><span class="note-line"></span><span>STAINLESS • FUNCTIONAL • BUILT TO LAST</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-image"></div>
+  
+  </div>
+</section>
+<section class="trust-strip"><div><b>82</b><span>Produk dalam katalog</span></div><i></i><div><b>01</b><span>Partner kebutuhan dapur</span></div><i></i><div><b>100%</b><span>Fokus pada kebutuhan usaha</span></div></section>
+<section class="catalog-section" id="catalog">
+  <div class="section-heading"><div><div class="eyebrow"><i></i> PRODUCT COLLECTION</div><h2>Temukan Produk<br><em>Yang Anda Butuhkan.</em></h2></div><p>Jelajahi koleksi perlengkapan dapur Kitchen Reborn. Gunakan pencarian atau kategori untuk menemukan produk lebih cepat.</p></div>
+  <div class="catalog-tools">
+    <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama produk..." autocomplete="off"><kbd>⌘ K</kbd></label>
+    <div class="filter-row" id="filters"><button class="filter active" data-category="Semua">Semua Produk</button></div>
+  </div>
+  <div class="results-line"><span id="resultCount">Memuat produk...</span><span>KOLEKSI KITCHEN REBORN</span></div>
+  <div class="product-grid" id="productGrid"></div>
+  <div class="empty-state" id="emptyState" hidden><b>Produk tidak ditemukan</b><span>Coba kata kunci atau kategori lainnya.</span></div>
+</section>
+<section class="about-section" id="about">
+  <div><div class="eyebrow light"><i></i> ABOUT KITCHEN REBORN</div><h2>Perlengkapan tepat<br>untuk <em>dapur andalan.</em></h2><p>Kitchen Reborn menghadirkan pilihan perlengkapan dapur untuk membantu kebutuhan operasional usaha kuliner, mulai dari meja kerja stainless hingga peralatan memasak dan penyimpanan.</p><a class="btn-light" href="#contact">Hubungi Kami <span>↘</span></a></div>
+</section>
+<section class="contact-section" id="contact"><div><div class="eyebrow"><i></i> LET'S TALK</div><h2>Ada yang ingin<br>Anda tanyakan?</h2><p>Hubungi tim Kitchen Reborn untuk menanyakan harga, spesifikasi, ukuran, dan ketersediaan produk.</p></div><a class="contact-card" id="contactLink" href="#" target="_blank" rel="noopener"><span class="wa-icon">✆</span><span><small>HUBUNGI KITCHEN REBORN</small><b>Klik disini untuk WhatsApp</b></span><strong></strong></a></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span> <b></b></span></a><span>© <span id="year"></span> Kitchen Reborn. All rights reserved.</span><a href="#home"></a></footer>
+<div class="modal" id="productModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-card"><button class="modal-close" data-close aria-label="Tutup">×</button><img id="modalImage" src="" alt=""><div class="modal-info"><span class="modal-category" id="modalCategory"></span><h3 id="modalName"></h3><p id="modalDescription"></p><a class="btn-primary" id="modalContact" href="#" target="_blank" rel="noopener">Tanyakan Produk <span>></span></a></div></div></div>
+<script src="script.js"></script>
+</body></html>

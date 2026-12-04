@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://kitchenreborn.id/sitemap.xml
+Sitemap: https://www.kitchenreborn.id/sitemap.xml

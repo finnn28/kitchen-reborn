@@ -14,6 +14,156 @@ const empty = document.getElementById("emptyState");
 const modal = document.getElementById("productModal");
 let lastFocusedElement = null;
 
+// ZOOM DAN GESER GAMBAR PRODUK PADA MODAL
+const modalImage = document.getElementById("modalImage");
+
+let imageScale = 1;
+let imageX = 0;
+let imageY = 0;
+
+const imagePointers = new Map();
+
+let dragStartX = 0;
+let dragStartY = 0;
+let pinchStartDistance = 0;
+let pinchStartScale = 1;
+
+function applyImageTransform() {
+  modalImage.style.transform =
+    `translate(${imageX}px, ${imageY}px) scale(${imageScale})`;
+}
+
+function resetProductImageZoom() {
+  imageScale = 1;
+  imageX = 0;
+  imageY = 0;
+
+  imagePointers.clear();
+  pinchStartDistance = 0;
+
+  applyImageTransform();
+}
+
+function getPointerDistance() {
+  const points = [...imagePointers.values()];
+
+  if (points.length < 2) return 0;
+
+  return Math.hypot(
+    points[0].x - points[1].x,
+    points[0].y - points[1].y
+  );
+}
+
+modalImage.style.transformOrigin = "center center";
+modalImage.style.willChange = "transform";
+
+modalImage.addEventListener("pointerdown", (event) => {
+  event.preventDefault();
+
+  modalImage.setPointerCapture(event.pointerId);
+
+  imagePointers.set(event.pointerId, {
+    x: event.clientX,
+    y: event.clientY,
+  });
+
+  if (imagePointers.size === 1) {
+    dragStartX = event.clientX - imageX;
+    dragStartY = event.clientY - imageY;
+  }
+
+  if (imagePointers.size === 2) {
+    pinchStartDistance = getPointerDistance();
+    pinchStartScale = imageScale;
+  }
+});
+
+modalImage.addEventListener("pointermove", (event) => {
+  if (!imagePointers.has(event.pointerId)) return;
+
+  imagePointers.set(event.pointerId, {
+    x: event.clientX,
+    y: event.clientY,
+  });
+
+  if (imagePointers.size >= 2) {
+    const distance = getPointerDistance();
+
+    if (pinchStartDistance > 0) {
+      imageScale = Math.max(
+        1,
+        Math.min(
+          4,
+          pinchStartScale * distance / pinchStartDistance
+        )
+      );
+
+      applyImageTransform();
+    }
+
+    return;
+  }
+
+  if (imageScale > 1) {
+    imageX = event.clientX - dragStartX;
+    imageY = event.clientY - dragStartY;
+
+    applyImageTransform();
+  }
+});
+
+function endImagePointer(event) {
+  imagePointers.delete(event.pointerId);
+
+  if (imagePointers.size === 1) {
+    const remainingPointer = [...imagePointers.values()][0];
+
+    dragStartX = remainingPointer.x - imageX;
+    dragStartY = remainingPointer.y - imageY;
+  }
+
+  if (imagePointers.size < 2) {
+    pinchStartDistance = 0;
+  }
+}
+
+modalImage.addEventListener("pointerup", endImagePointer);
+modalImage.addEventListener("pointercancel", endImagePointer);
+
+modalImage.addEventListener("lostpointercapture", (event) => {
+  imagePointers.delete(event.pointerId);
+});
+
+modalImage.addEventListener("wheel", (event) => {
+  event.preventDefault();
+
+  imageScale = Math.max(
+    1,
+    Math.min(
+      4,
+      imageScale + (event.deltaY < 0 ? 0.2 : -0.2)
+    )
+  );
+
+  if (imageScale === 1) {
+    imageX = 0;
+    imageY = 0;
+  }
+
+  applyImageTransform();
+}, { passive: false });
+
+// Klik dua kali untuk memperbesar atau mengembalikan ukuran
+modalImage.addEventListener("dblclick", () => {
+  if (imageScale > 1) {
+    resetProductImageZoom();
+  } else {
+    imageScale = 2;
+    applyImageTransform();
+  }
+});
+
 function waLink(
   message = "Halo Kitchen Reborn, saya ingin bertanya tentang produk."
 ) {
@@ -244,8 +394,10 @@ function openProduct(id) {
 
   if (!product) return;
 
-  document.getElementById("modalImage").src = product.image;
-  document.getElementById("modalImage").alt = product.name;
+  modalImage.src = product.image;
+  modalImage.alt = product.name;
+
+resetProductImageZoom();
 
   document.getElementById("modalName").textContent =
     product.name;

@@ -648,10 +648,18 @@
     "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
     "provisional": false
   },
-    {
+  {
     "id": 84,
     "name": "Showcase 2 pintu merk DAIMITSU",
     "image": "assets/products/product-83.jpeg",
+    "category": "Pendingin & Showcase",
+    "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
+    "provisional": false
+  },
+  {
+    "id": 85,
+    "name": "Showcase 3 Pintu",
+    "image": "assets/products/product-84.jpeg",
     "category": "Pendingin & Showcase",
     "description": "Hubungi Kitchen Reborn untuk informasi spesifikasi, ukuran, dan ketersediaan produk.",
     "provisional": false

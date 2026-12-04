@@ -118,16 +118,10 @@
     </section>
 
     <section class="trust-strip">
-      <div>
-        <b>82</b>
-        <span>Produk dalam katalog</span>
-      </div>
-
-      <i></i>
 
       <div>
         <b>01</b>
-        <span>Partner kebutuhan dapur</span>
+        <span>Partner kebutuhan dapur anda</span>
       </div>
 
       <i></i>
@@ -181,42 +175,47 @@
       </div>
 
       <!-- KATALOG PRODUK -->
-      <div class="product-carousel">
 
-        <button
-          class="catalog-arrow"
-          id="catalogPrev"
-          type="button"
-          aria-label="Produk sebelumnya"
-          disabled
-        >
-          ‹
-        </button>
+<!-- KATALOG PRODUK -->
+<div class="product-carousel">
+  <div class="product-grid" id="productGrid"></div>
+</div>
 
-        <div class="product-grid" id="productGrid"></div>
+<!-- NAVIGASI HALAMAN KATALOG -->
+<div class="catalog-pagination-wrap">
+  <button
+    class="catalog-arrow"
+    id="catalogPrev"
+    type="button"
+    aria-label="Halaman produk sebelumnya"
+    disabled
+  >
+    ‹
+  </button>
 
-        <button
-          class="catalog-arrow"
-          id="catalogNext"
-          type="button"
-          aria-label="Produk berikutnya"
-        >
-          ›
-        </button>
+  <div
+    class="catalog-pagination"
+    id="catalogPagination"
+    aria-label="Navigasi halaman produk"
+  ></div>
 
-      </div>
+  <button
+    class="catalog-arrow"
+    id="catalogNext"
+    type="button"
+    aria-label="Halaman produk berikutnya"
+    disabled
+  >
+    ›
+  </button>
+</div>
 
-      <!-- INDIKATOR HALAMAN -->
-      <div
-        class="catalog-pagination"
-        id="catalogPagination"
-        aria-label="Navigasi halaman produk"
-      ></div>
+<!-- PESAN JIKA PRODUK TIDAK DITEMUKAN -->
+<div class="empty-state" id="emptyState" hidden>
+  <b>Produk tidak ditemukan</b>
+  <span>Coba kata kunci atau kategori lainnya.</span>
+</div>
 
-      <div class="empty-state" id="emptyState" hidden>
-        <b>Produk tidak ditemukan</b>
-        <span>Coba kata kunci atau kategori lainnya.</span>
-      </div>
     </section>
 
     <section class="about-section" id="about">
@@ -305,9 +304,13 @@
         ×
       </button>
 
-      <img id="modalImage" src="" alt="">
+      
+      <div class="modal-image-frame">
+        <img id="modalImage" src="" alt="">
+      </div>
 
       <div class="modal-info">
+
         <span class="modal-category" id="modalCategory"></span>
 
         <h3 id="modalName"></h3>

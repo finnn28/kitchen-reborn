@@ -1347,3 +1347,132 @@ footer
 }
 
 
+
+/* Social Media Contact Cards */
+
+/* Social Media Buttons */
+.contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+.contact-actions .contact-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 78px;
+  padding: 16px 20px;
+
+  /* Menyatu dengan background halaman Kontak */
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 14px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  transition:
+    background 0.4s ease,
+    border-color 0.4s ease,
+    color 0.4s ease,
+    box-shadow 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* Efek hover umum */
+.contact-actions .contact-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Icon */
+.contact-actions .social-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  color: #ffffff;
+  transition: color 0.4s ease;
+}
+
+.contact-actions .social-icon svg {
+  display: block;
+  width: 27px;
+  height: 27px;
+}
+
+/* Teks */
+.contact-actions .social-label {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-actions .social-label small {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  transition: color 0.4s ease;
+}
+
+.contact-actions .social-label b {
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  transition: color 0.4s ease;
+}
+
+.contact-actions .social-arrow {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 400;
+  transition: color 0.4s ease;
+}
+
+/* WhatsApp: hijau */
+.contact-actions .social-whatsapp:hover {
+  background: #25D366;
+  border-color: #25D366;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.2);
+}
+
+/* Instagram: gradasi ungu, pink, dan oranye */
+.contact-actions .social-instagram:hover {
+  background: linear-gradient(
+    115deg,
+    #833AB4 0%,
+    #C13584 45%,
+    #F77737 100%
+  );
+  border-color: #E1306C;
+  box-shadow: 0 8px 24px rgba(225, 48, 108, 0.2);
+}
+
+/* Facebook: biru */
+.contact-actions .social-facebook:hover {
+  background: #1877F2;
+  border-color: #1877F2;
+  box-shadow: 0 8px 24px rgba(24, 119, 242, 0.2);
+}
+
+/* Aksesibilitas */
+@media (prefers-reduced-motion: reduce) {
+  .contact-actions .contact-card,
+  .contact-actions .social-icon,
+  .contact-actions .social-label small,
+  .contact-actions .social-label b,
+  .contact-actions .social-arrow {
+    transition: none;
+  }
+
+  .contact-actions .contact-card:hover {
+    transform: none;
+  }
+}
